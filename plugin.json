@@ -1,0 +1,17 @@
+{
+  "name": "fnt-zalo-mini-app-commerce",
+  "displayName": "Kiến trúc và triển khai bán hàng trên Zalo Mini App kết nối hệ thống nội bộ",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnt-zalo-mini-app-commerce",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiến trúc và triển khai bán hàng trên Zalo Mini App kết nối hệ thống nội bộ - Thiết kế kiến trúc kỹ thuật cho ứng dụng thương mại trên Zalo Mini App | AI Skill Fintech Việt Nam",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnt-zalo-mini-app-commerce cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnt-zalo-mini-app-commerce"
+  ]
+}
